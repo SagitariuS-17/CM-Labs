@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>CM-Labs | Desarrollo de aplicaciones</title>
-  
+
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-  <!-- Añadir Font Awesome CDN para iconos -->
+  <!-- Font Awesome CDN para iconos -->
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -61,18 +61,18 @@
       background: white;
       padding: 1.5rem 2rem;
       box-shadow: 0 6px 14px rgba(0,0,0,0.1);
-      overflow-y: auto;       
-      overflow-x: hidden;     
+      overflow-y: auto;
+      overflow-x: hidden;
       display: grid;
-      grid-template-columns: repeat(4, 1fr); 
+      grid-template-columns: repeat(4, 1fr);
       grid-auto-rows: 320px;
       gap: 1.5rem;
       border-radius: 0;
       border: none;
-      place-items: center;    
+      place-items: center;
       justify-content: center;
       width: 100%;
-      max-width: 1200px;      
+      max-width: 1200px;
       box-sizing: border-box;
     }
     .card {
@@ -111,15 +111,6 @@
       object-fit: cover;
       display: block;
       border-radius: 0;
-    }
-    .app-info p {
-      font-size: 1rem;
-      color: #555;
-      margin-bottom: 1rem;
-      line-height: 1.4;
-      text-align: justify;
-      overflow-wrap: break-word;
-      overflow: hidden;
     }
     .btn-playstore {
       background-color: #3bccff;
@@ -240,11 +231,75 @@
       text-align: center;
       padding: 0.75rem 1rem;
       border: 1px solid #ccc;
-        -webkit-user-select: none; /* Safari y Chrome antiguos */
-        -moz-user-select: none;    /* Firefox */
-        -ms-user-select: none;     /* IE/Edge antiguos */
-        user-select: none;         /* Navegadores modernos */
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
     }
+
+    /* ===== Sección de créditos ===== */
+    .creditos-section {
+      width: 100%;
+      max-width: 1300px;
+      margin-top: 2rem;
+      background: white;
+      padding: 1.5rem 2rem;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      box-sizing: border-box;
+    }
+    .creditos-section h2 {
+      color: #007acc;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      text-align: center;
+    }
+    .creditos-section .creditos-intro {
+      color: #555;
+      font-size: 0.95rem;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+    .tabla-wrap {
+      overflow-x: auto; /* en celular se desplaza de lado */
+    }
+    .tabla-creditos {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+      min-width: 640px;
+    }
+    .tabla-creditos th {
+      background: #007acc;
+      color: white;
+      text-align: left;
+      padding: 0.7rem 1rem;
+      font-weight: 600;
+    }
+    .tabla-creditos td {
+      padding: 0.7rem 1rem;
+      border-bottom: 1px solid #e3e8ee;
+      color: #444;
+      vertical-align: top;
+    }
+    .tabla-creditos tbody tr:hover {
+      background: #f2f8fc;
+    }
+    .tabla-creditos a {
+      color: #007acc;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .tabla-creditos a:hover {
+      text-decoration: underline;
+    }
+    .creditos-nota {
+      margin-top: 0.8rem;
+      font-size: 0.82rem;
+      color: #777;
+      text-align: center;
+    }
+
     footer {
       margin-top: 1rem;
       width: 100%;
@@ -282,6 +337,9 @@
       .contact-section {
         height: auto;
         width: 100%;
+      }
+      .creditos-section {
+        padding: 1.2rem 1rem;
       }
     }
   </style>
@@ -387,7 +445,7 @@
     </div>
 
     <section class="contact-section" id="contacto">
-      <h2>Servicio al Cliente Zinko</h2>
+      <h2>Servicio al Cliente</h2>
       <p>¿Quieres eliminar Cuenta y Datos de alguna de nuestras aplicaciones? Contáctame.</p>
       <form action="https://formspree.io/f/mqadgepn" method="POST">
         <input type="text" name="nombre" placeholder="Tu nombre" required />
@@ -400,6 +458,34 @@
       </div>
     </section>
   </main>
+
+  <!-- ===== Créditos de recursos de terceros ===== -->
+  <section class="creditos-section" id="creditos">
+    <h2>Créditos</h2>
+    <p class="creditos-intro">Gracias a los diseñadores cuyos recursos hacen posibles nuestras aplicaciones.</p>
+    <div class="tabla-wrap">
+      <table class="tabla-creditos">
+        <thead>
+          <tr>
+            <th>Diseñador</th>
+            <th>Recurso</th>
+            <th>Aplicación</th>
+            <th>Fuente</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Para agregar otro crédito, copia una fila <tr>...</tr> completa -->
+          <tr>
+            <td><a href="https://www.flaticon.es/autores/magnific" target="_blank" rel="noopener noreferrer">Magnific</a></td>
+            <td><a href="https://www.flaticon.es/iconos-gratis/snooker" title="snooker iconos" target="_blank" rel="noopener noreferrer">Snooker iconos creados por Magnific - Flaticon</a></td>
+            <td>Di-puuL (icono de la aplicación)</td>
+            <td><a href="https://www.flaticon.es" target="_blank" rel="noopener noreferrer">Flaticon</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="creditos-nota">Algunos recursos fueron adaptados (colores y ajustes de diseño) para su uso en nuestras aplicaciones.</p>
+  </section>
 
   <footer>
     <p>© 2025 CM-Labs. Todos los derechos reservados.</p>
